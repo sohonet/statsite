@@ -13,6 +13,6 @@ Build-Depends: debhelper-compat (= 13),
 
 Package: statsite
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}
+Depends: ${shlibs:Depends}, ${misc:Depends}, adduser
 Description: C implementation of statsd
  Statsite collects stats and sends them to an upstream server.
